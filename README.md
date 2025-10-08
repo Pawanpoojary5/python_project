@@ -1,0 +1,1 @@
+This repository features a collection of beginner-friendly Python projects such as a To-Do List, Calculator, Calendar, Quiz Game, Password Generator, Number Guessing Game, Contact Book, Alarm Clock, Expense Tracker, Unit Converter, and many more basics like Palindrome Checker, Fibonacci Series, and Vowel Counter. A simple way to practice Python logic and problem-solving.
